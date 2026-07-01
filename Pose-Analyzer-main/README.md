@@ -272,3 +272,11 @@ AI & Web Development Enthusiast
 
 GitHub: https://github.com/Ranjit1401
 Email: ranjitbhardwaj1401@gmail.com
+
+**Nikita Mishra**
+
+BTech CSE (AI & ML)  
+AI & Web Development Enthusiast
+
+GitHub: https://github.com/nikita09-lab
+Email: nikitamishra090906@gmail.com
